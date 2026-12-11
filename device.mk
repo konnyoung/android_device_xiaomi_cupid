@@ -35,3 +35,6 @@ PRODUCT_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
+
+# MIUI Camera (optional, only if the repo is synced)
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-cupid/device.mk)

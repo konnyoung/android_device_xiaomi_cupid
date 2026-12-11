@@ -25,3 +25,6 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 
 # Screen density
 TARGET_SCREEN_DENSITY := 440
+
+# MIUI Camera (optional, only if the repo is synced)
+-include device/xiaomi/miuicamera-cupid/BoardConfig.mk
